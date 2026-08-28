@@ -1,0 +1,5 @@
+PSPJ registration: true
+DS registration: true
+OS registration: true
+Clashing registration: false
+Registered courses: 3 | Monday courses: 1
