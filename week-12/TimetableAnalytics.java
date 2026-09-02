@@ -15,7 +15,7 @@ public class TimetableAnalytics {
     private void printTimetable() {
         long monday = registrations.stream().filter(r -> r.day().equals("Mon")).count();
         double averageHour = registrations.stream().mapToInt(Registration::hour).average().orElse(0);
-        System.out.println("COURSE REGISTRATION & TIMETABLE — FINAL RELEASE");
+        System.out.println("COURSE REGISTRATION & TIMETABLE - FINAL RELEASE");
         for (Registration r : registrations)
             System.out.printf("%s | %-18s | %s %02d:00%n", r.code(), r.title(), r.day(), r.hour());
         System.out.printf("Registered courses: %d | Monday courses: %d | Average start: %.1f%n",

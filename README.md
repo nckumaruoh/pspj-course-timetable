@@ -13,12 +13,19 @@ PSPJ Java project developed as twelve incremental, reviewable weekly milestones.
 
 ## Run a milestone
 
-Open the required `week-XX` folder, then compile and run its Java source. Each weekly folder includes an `EVIDENCE.md` file describing the verification target.
+Open the required week folder, then compile and run its Java source. Each weekly folder includes a procedure, execution trace and exact console-output record in addition to any earlier evidence file.
 
-```text
-javac CourseTimetable.java
-java CourseTimetable
-```
+~~~text
+Weeks 01–06: javac CourseTimetable.java && java CourseTimetable
+Week 07:      javac CourseCatalog.java && java CourseCatalog
+Week 08:      javac TimetableSearch.java && java TimetableSearch
+Week 09:      javac Course.java && java CourseDemo
+Week 10:      javac RegistrationGuard.java && echo 7 | java RegistrationGuard
+Week 11:      javac RegistrationFile.java && java RegistrationFile
+Week 12:      javac TimetableAnalytics.java && java TimetableAnalytics
+~~~
+
+Week 11 writes registered-courses.txt in its own working folder. The file is intentionally generated at runtime and is not required in version control.
 
 ## Submission record
 
@@ -28,10 +35,10 @@ Each week is a separate Git commit. Learners should pull the repository, complet
 
 The final program registers courses, detects same-slot clashes, prints the timetable and calculates simple timetable analytics.
 
-```text
+~~~text
 cd week-12
 javac TimetableAnalytics.java
 java TimetableAnalytics
-```
+~~~
 
 See [`docs/FINAL_DOCUMENTATION.md`](docs/FINAL_DOCUMENTATION.md) for the procedure and test trace.
