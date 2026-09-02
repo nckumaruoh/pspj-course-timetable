@@ -1,0 +1,2 @@
+26SC1101E | PSPJ | Mon 09:00
+Clash with DBMS: false
